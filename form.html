@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form of the website</title>
+    <style>
+        *{
+            background-color: blueviolet;
+            margin:1px;
+        }
+     form .one label{ 
+        display: block;
+        padding:5px;
+       font-size:larger ;
+      }
+      form .one input{
+        border:2px solid black;
+        padding:5px;
+        width:300px;
+      }
+      form .two label{
+        display:block;
+         padding:5px;
+       font-size:larger ;
+      }
+      form .two input{
+        border:2px solid black;
+        padding:5px;
+        width:300px;
+      }
+      .right{
+        text-align:right;
+      }
+      .left{
+        text-align:left;
+      }
+    </style>
+</head>
+<body>
+    <form>
+        <h1>Please fill the personal information form and then go to the table </h1>
+        
+        <fieldset class="one">
+            <legend>this is personal info</legend>
+        
+        <label>Name : </label>
+        <input type="text" name="" id="">
+        <label>Father name : </label>
+        <input type="text" name="" id="">
+        <label>Mother name : </label>
+        <input type="text" name="" id="">
+        <label> Date of birth(use datetime type) : </label>
+        <input type="datetime" name="" id="">
+        <label>Email :</label>
+        <input type="email" name="" id="" placeholder="abcd@gmail.com" required>
+        <label>password :</label>
+        <input type="password" name="" id="" placeholder="30%&*DGao">
+       
+       </fieldset>
+       
+       <fieldset>
+        <legend>choose gender</legend>
+        <label>Select your gender : </label>
+        <!-- if cls name same then radio button select just one else all -->
+        <input type="radio" name="asdf" id="man">
+        <label for="man">Man</label>
+        <input type="radio" name="asdf" id="women">
+        <label for="women">Women</label>
+        <input type="radio" name="asdf" id="3rd ">
+        <label for="3rd ">3rd</label>
+       </fieldset>
+       <fieldset>
+        <legend>address typing</legend>
+        <label for="">Address</label>
+        <textarea cols="15" rows="5"></textarea>
+       </fieldset>
+       <fieldset>
+        <legend>chose sub </legend>
+          <!-- if cls name same then cheackbox select just one else all -->
+        <input type="checkbox" name="" id="one">
+        <label for="one">Physics</label>
+        <input type="checkbox" name="" id="two">
+        <label for="two">Chemistry</label>
+        <input type="checkbox" name="" id="three">
+        <label for="three">Biology</label>
+        <input type="checkbox" name="" id="four">
+        <label for="four">Higher Math </label>
+       </fieldset>
+       <fieldset class="two">
+        <legend>some basic practise</legend>
+        <!-- this is very usefull  of date -->
+        <label for="date : ">Date (use date type)</label>
+        <input type="date" name="" id="date">
+        <label for="c">Color : </label>
+        <input type="color" name="" id="c">
+        <label for="f">file : </label>
+        <input type="file" name="" id="f">
+        <label for="t">time : </label>
+        <input type="time" name="" id="t">
+        <label for="url">Url : </label>
+        <input type="url" name="" id="url">
+        <label for="">img : </label>
+        <input type="image" src="" alt="">
+        <label for="search">Search : </label>
+        <input type="search" name="" id="search">
+        <label for="btn">Button : </label>
+        <input type="button" value="btn">
+        <label for="m">Month</label>
+        <input type="month" name="" id="m">
+       </fieldset>
+       <br>
+       <!-- this is the button -->
+        <div class="left">
+       <input type="submit" value="Submit">
+       </div>
+       <div class="right">
+       <input type="reset" value="Clear">
+       </div>
+    </form>
+    <h2>you can see the table just click the button </h2>
+   <button style="border:5px solid green;padding:5px;border-radius: 5px;background-color: aquamarine;"> <a href="table.html">Click table</a></button>
+</body>
+</html>

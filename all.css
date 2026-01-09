@@ -1,0 +1,66 @@
+/* this is the website_structure */
+*{
+    margin:10px;
+    background-color: yellow;
+
+}
+nav li {
+    margin:100px;
+    list-style: none;
+    display:inline;
+    border:5px solid purple;
+    padding:5px;
+    background-color:aquamarine;
+
+}
+nav li:hover{
+    color:red;
+    background-color: skyblue;
+}
+h1,h2,h3{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: underline;
+    text-shadow: 1px 1px;
+    border:5px solid white;
+    border-radius: 20px;
+    background-color: blue;
+    padding:5px 10px;
+}
+.img1{
+    text-align: center;
+       box-shadow:25px 20px red;
+    background-color:green;
+
+}
+.video1{
+    text-align:center;
+    background-color:blueviolet;
+
+    box-shadow: 30px 35px orange;
+}
+.oneparagraph{
+    text-align: justify;
+    color:blue;
+    background-image: url(pic/seashore.jpg);
+    background-position: center;
+    background-size:auto;
+}
+.video2{
+    text-align:center;
+    background-color: aqua;
+    box-shadow: 10px 25px rgb(217, 135, 12);
+}
+#link{
+    border:10px solid rgb(218, 78, 23);
+    border-radius: 20px;
+    padding:5px;
+    text-align:center;
+    background-color: aqua;
+    
+}
+footer div li{
+    display:inline;
+    color:blueviolet;
+    font-size: bold;
+}
