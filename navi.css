@@ -1,0 +1,19 @@
+nav ul{
+    display:flex;
+    margin:10px;
+}
+nav li{
+  list-style:none;
+  margin:20px;
+  font-weight: 200px;
+    cursor:pointer;
+ 
+}
+nav li:hover{
+    background-color:lightgray;
+}
+nav a{
+    text-decoration: none;
+     color:black;
+     /* cursor:pointer; */
+}
